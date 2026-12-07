@@ -358,7 +358,7 @@ button:focus-visible{
   position: absolute;
   left: 100px;
   top: -100px;
-  z-index: 100px;
+  z-index: 15px;
 }
 
 .skip-link:focus{
@@ -370,10 +370,15 @@ button:focus-visible{
    ========================================================== */
 
 /* J1: Sticky header */
-
+.site-header{
+  position: sticky;
+  top: 0px;
+}
 
 /* J2: Jump links that don't hide under the header */
-
+[id] {
+  scroll-margin-top: 80px;
+}
 
 /* ==========================================================
    PART 3: NAVIGATION PATTERNS
